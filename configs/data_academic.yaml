@@ -1,0 +1,33 @@
+# Academic Vietnamese Traffic Sign Dataset (Huan & Lenh 2025, CC BY 4.0)
+# Target 70/15/15, grouped by reviewed scenes, video, dHash, pHash and thumbnail similarity.
+# Raw supercategory id=0 ('traffic-sign') dropped; 23 classes mapped from 1..23 -> 0..22.
+path: data/processed/academic
+train: images/train
+val: images/val
+test: images/test
+
+nc: 23
+names:
+  0: I.434a_Bus_station
+  1: W.201a_Dangerous_turn_left
+  2: W.201b_Dangerous_turn_right
+  3: P.124a_No_U_turn
+  4: P.102_No_entry
+  5: P.108a_No_semi_trailer
+  6: P.123a_No_left_turn
+  7: P.131a_No_parking
+  8: P.123b_No_right_turn
+  9: P.130_No_stopping
+  10: R.302a_Keep_right
+  11: W.224_Pedestrian_crossing
+  12: R.303_Roundabout
+  13: W.245a_Slow_down
+  14: P.127_Speed_limit_40
+  15: P.127_Speed_limit_50
+  16: P.127_Speed_limit_60
+  17: R.122_Stop
+  18: W.209_Traffic_light
+  19: P.115_Weight_limit
+  20: W.207a_Minor_road_both
+  21: W.207c_Minor_road_left
+  22: W.207b_Minor_road_right

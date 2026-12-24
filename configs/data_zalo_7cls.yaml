@@ -1,0 +1,17 @@
+# Zalo AI Challenge 2020 - Traffic Sign Detection (7 groups, 1622x626 panoramic)
+# Target 70/15/15 by image count, whole streets only. Near copies stay together.
+# Raw categories 1..7 mapped to YOLO IDs 0..6.
+path: data/processed/zalo2020
+train: images/train
+val: images/val
+test: images/test
+
+nc: 7
+names:
+  0: P.102_Cam_nguoc_chieu
+  1: Cam_dung_va_do
+  2: Cam_re
+  3: P.127_Gioi_han_toc_do
+  4: Cam_con_lai
+  5: Nguy_hiem
+  6: Hieu_lenh

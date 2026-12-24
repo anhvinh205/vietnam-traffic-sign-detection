@@ -1,0 +1,48 @@
+orig_split,ann_id,file_name,orig_raw_cat_id,action,new_raw_cat_id,reason
+train,374,805.png,1,relabel,2,Visual crop and scene context match group 2.
+train,4581,5997.png,2,relabel,5,Visual crop and scene context match group 5.
+train,6976,9187.png,2,relabel,5,Visual crop and scene context match group 5.
+train,3476,5193.png,3,relabel,4,Visual crop and scene context match group 4.
+train,9540,10526.png,3,relabel,2,Visual crop and scene context match group 2.
+train,10953,12442.png,3,relabel,4,Visual crop and scene context match group 4.
+train,2006,4262.png,4,relabel,5,Visual crop and scene context match group 5.
+train,3156,4945.png,4,relabel,5,Visual crop and scene context match group 5.
+train,287,610.png,5,relabel,2,Visual crop and scene context match group 2.
+train,721,1486.png,5,relabel,4,Visual crop and scene context match group 4.
+train,722,1486.png,5,relabel,4,Visual crop and scene context match group 4.
+train,723,1486.png,5,relabel,4,Visual crop and scene context match group 4.
+train,724,1486.png,5,relabel,4,Visual crop and scene context match group 4.
+train,915,1800.png,5,relabel,2,Visual crop and scene context match group 2.
+train,1074,3055.png,5,relabel,2,Visual crop and scene context match group 2.
+train,1075,3055.png,5,relabel,2,Visual crop and scene context match group 2.
+train,1685,4066.png,5,relabel,4,Visual crop and scene context match group 4.
+train,2002,4261.png,5,relabel,2,Visual crop and scene context match group 2.
+train,2706,4660.png,5,relabel,4,Visual crop and scene context match group 4.
+train,3072,4891.png,5,relabel,2,Visual crop and scene context match group 2.
+train,5700,7288.png,5,relabel,4,Visual crop and scene context match group 4.
+train,5850,7466.png,5,relabel,2,Visual crop and scene context match group 2.
+train,8369,10718.png,5,relabel,4,Visual crop and scene context match group 4.
+train,9159,11285.png,5,relabel,4,Visual crop and scene context match group 4.
+train,9172,10799.png,5,relabel,4,Visual crop and scene context match group 4.
+train,9173,10799.png,5,relabel,4,Visual crop and scene context match group 4.
+train,9174,10799.png,5,relabel,4,Visual crop and scene context match group 4.
+train,10678,12063.png,5,relabel,4,Visual crop and scene context match group 4.
+train,10906,12405.png,5,relabel,7,Visual crop and scene context match group 7.
+train,10961,12442.png,5,relabel,4,Visual crop and scene context match group 4.
+train,8851,11098.png,6,relabel,2,Visual crop and scene context match group 2.
+train,10716,12137.png,6,relabel,7,Visual crop and scene context match group 7.
+train,2444,4508.png,7,relabel,6,Visual crop and scene context match group 6.
+train,2445,4508.png,7,relabel,6,Visual crop and scene context match group 6.
+train,7791,10199.png,7,relabel,6,Visual crop and scene context match group 6.
+train,8947,11161.png,7,relabel,6,Visual crop and scene context match group 6.
+train,9314,10040.png,7,relabel,5,Visual crop and scene context match group 5.
+train,6297,8088.png,7,drop,,Bounding box depicts road user or vehicle instead of sign.
+train,10899,12392.png,7,drop,,Bounding box depicts road user or vehicle instead of sign.
+train,10996,12519.png,7,drop,,Bounding box depicts road user or vehicle instead of sign.
+train,988,1874.png,4,relabel,5,"3.5 weight restriction, not a speed limit."
+train,2592,4596.png,4,relabel,3,Turn prohibition visible in context.
+train,2273,4404.png,5,drop,,Supplementary text plate.
+train,10675,12053.png,5,relabel,3,Turn prohibition visible in context.
+train,5520,7062.png,7,relabel,6,Yellow triangular warning sign.
+train,9088,9152.png,5,relabel,4,Speed limit visible in context and corroborated by overlapping annotations.
+train,10604,10376.png,5,relabel,4,Speed limit visible in context and corroborated by overlapping annotations.

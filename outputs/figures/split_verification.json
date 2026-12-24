@@ -1,0 +1,99 @@
+{
+  "academic": {
+    "images": 2572,
+    "boxes": 4078,
+    "shared_groups": 0,
+    "duplicate_files": 0,
+    "splits": {
+      "train": {
+        "images": 1801,
+        "boxes": 2855,
+        "classes": 23,
+        "groups": 80,
+        "min_boxes_per_class": 38
+      },
+      "val": {
+        "images": 382,
+        "boxes": 612,
+        "classes": 23,
+        "groups": 27,
+        "min_boxes_per_class": 9
+      },
+      "test": {
+        "images": 389,
+        "boxes": 611,
+        "classes": 23,
+        "groups": 27,
+        "min_boxes_per_class": 7
+      }
+    },
+    "cross_split": {
+      "train_val": {
+        "min_dhash": 8,
+        "min_phash": 10,
+        "max_correlation": 0.88625
+      },
+      "train_test": {
+        "min_dhash": 10,
+        "min_phash": 12,
+        "max_correlation": 0.85255
+      },
+      "val_test": {
+        "min_dhash": 12,
+        "min_phash": 14,
+        "max_correlation": 0.85723
+      }
+    },
+    "max_box_iou": 0.14604,
+    "status": "passed"
+  },
+  "zalo2020": {
+    "images": 4441,
+    "boxes": 8920,
+    "shared_groups": 0,
+    "duplicate_files": 0,
+    "splits": {
+      "train": {
+        "images": 3101,
+        "boxes": 6230,
+        "classes": 7,
+        "groups": 23,
+        "min_boxes_per_class": 332
+      },
+      "val": {
+        "images": 673,
+        "boxes": 1340,
+        "classes": 7,
+        "groups": 6,
+        "min_boxes_per_class": 67
+      },
+      "test": {
+        "images": 667,
+        "boxes": 1350,
+        "classes": 7,
+        "groups": 9,
+        "min_boxes_per_class": 77
+      }
+    },
+    "cross_split": {
+      "train_val": {
+        "min_dhash": 6,
+        "min_phash": 10,
+        "max_correlation": 0.87175
+      },
+      "train_test": {
+        "min_dhash": 6,
+        "min_phash": 10,
+        "max_correlation": 0.91108
+      },
+      "val_test": {
+        "min_dhash": 9,
+        "min_phash": 12,
+        "max_correlation": 0.89557
+      }
+    },
+    "max_box_iou": 0.35971,
+    "status": "passed"
+  },
+  "cross_dataset_exact_duplicates": 0
+}

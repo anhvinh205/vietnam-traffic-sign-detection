@@ -1,0 +1,82 @@
+orig_split,ann_id,file_name,orig_raw_cat_id,action,new_raw_cat_id,reason
+train,1175,IMG_4184-MOV_out0060_png.rf.3ab88f9dad3eae4dafee377b8e019841.jpg,3,relabel,8,Visually confirmed blue/red P.131a (No parking) in flagged_6.png
+valid,150,IMG_4203-MOV_out0003_png.rf.5a8960d1546bb942746952c23de8e56a.jpg,3,relabel,12,Visually confirmed yellow triangle W.224 (Pedestrian crossing) in flagged_6.png
+valid,74,2786_jpg.rf.2bd04b242198213d98f6c692ebbbcf98.jpg,21,relabel,1,Visually confirmed blue bus sign I.434a (Bus station) in flagged_6.png
+train,81,z4917506395090_e4e14b7931139e90d74f11c174fa8a3b_jpg.rf.0692040a5d663f960e2475e54784a9ef.jpg,23,relabel,20,Visually confirmed 8t weight limit P.115 in flagged_6.png
+train,774,IMG_4175-MOV_out0013_png.rf.c731e8466777586b99731dbc897bd14c.jpg,23,relabel,21,Visually confirmed two-sided minor road W.207a in flagged_6.png
+train,2056,IMG_4147-MOV_out0012_png.rf.175fe939d1fcddc466991e6526158ca7.jpg,22,drop,,Visually confirmed W.203c (road narrows on right) outside 23 classes in flagged_6.png
+train,68,z4937126821780_65698cb4636cd371ca7efa94b5ea0124_jpg.rf.05ac5d49fcf97fc6ca209ac3faff78db.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,307,z4937126975096_c508fb9496b48e4dd96316b037d30368_jpg.rf.71988bb3f4c3d46d7aa58fcef48e3aa8.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,685,z4937126820463_126e1b00053b3e95bf570bb7544fc5f9_jpg.rf.c0ec1a79240fe5b4c0d9b82abb8dadaa.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,779,z4937127108653_a6314cb73601dafd6e9395901f49da6b_jpg.rf.c839bc52e20d1381a6f6b529e413e4fa.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,1530,z4937126820468_eacae625e2276c81590102e72d224915_jpg.rf.5d645c530eef8992e04a9f7d76f1660b.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,1770,z4937126975097_c6b71d536b773153cbaca6b7faec4c56_jpg.rf.f41d7912b5642a97645f60cdd9005add.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,2812,z4937126957491_eb0baa333ee5225b68e18a900f0da127_jpg.rf.ab455d3b61041e0ecf2ab9ec1e1e7734.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+valid,7,z4937126821782_442d36420cd02684730d6491cdffc337_jpg.rf.081579c32fcd6047488911af40b91e95.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+valid,148,z4937127105425_ac7aee351e843356c11db10d14a4cc8c_jpg.rf.580ec3542fd801fb25f20dd9fd1bae38.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+valid,226,z4937127059919_70d8a8769fed6b474ee35b096792a007_jpg.rf.70eda594e13b6004569399337fee36ed.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+valid,435,z4937126982580_02a0162516e391d071df0e1bd2388422_jpg.rf.ce1b0648e2ca226a44f4b49e34e89f7e.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+test,119,z4937126821781_fbee9201fc188ee2cd67e60dc04b5aa3_jpg.rf.72619b02cf1310bbec4e870433eae46d.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+test,261,z4937126813131_2f243f4749b5667beccd9e06b70e4063_jpg.rf.ebd5df2c2a5db02a1cf9b5dfdfafaa92.jpg,22,relabel,23,Visually confirmed right-branch W.207b in c22_all_wide_zoom.png
+train,1812,IMG_4004-MOV_out0007_png.rf.f77903854fb2a3260b5aad930f557495.jpg,2,relabel,22,"Visual review of original sign and surrounding context, actual W.207c."
+train,2771,IMG_4127-MOV_out0010_png.rf.a76b84d6f20cd2fd26ff41dbf31a4749.jpg,2,relabel,22,"Visual review of original sign and surrounding context, actual W.207c."
+train,1600,3134_jpg.rf.62e55b4e3fbc26cde422512ebdaca4b2.jpg,5,relabel,8,"Visual review of original sign and surrounding context, actual P.131a."
+test,86,IMG_4147-MOV_out0022_png.rf.5657c1ae0ccfef1912b7207a05de08ed.jpg,8,relabel,10,"Visual review of original sign and surrounding context, actual P.130."
+train,59,IMG_4049-MOV_out0022_png.rf.04ef3c05c510f78bef6be992a11240a2.jpg,8,relabel,10,"Visual review of original sign and surrounding context, actual P.130."
+train,225,2674_jpg.rf.6ae5cff13e4e829d4b1e4a3f2aeb546f.jpg,8,relabel,5,"Visual review of original sign and surrounding context, actual P.102."
+train,2601,0837_jpg.rf.9a6e4f46281efed0b13f65f17b2b254a.jpg,9,relabel,8,"Visual review of original sign and surrounding context, actual P.131a."
+train,1039,0425_jpg.rf.de0553ad0bac8456e6b073636c05b0a4.jpg,10,relabel,6,"Visual review of original sign and surrounding context, actual P.108a."
+train,1320,0682_jpg.rf.4ac5b5c3629662206ecfc8fe76aa2d16.jpg,10,relabel,7,"Visual review of original sign and surrounding context, actual P.123a."
+train,1410,2699_jpg.rf.5294e4bcacc7f3cd93d9022d7f9f85bd.jpg,10,relabel,17,"Visual review of original sign and surrounding context, actual P.127 (60)."
+train,1411,2699_jpg.rf.5294e4bcacc7f3cd93d9022d7f9f85bd.jpg,10,relabel,17,"Visual review of original sign and surrounding context, actual P.127 (60)."
+train,1412,2699_jpg.rf.5294e4bcacc7f3cd93d9022d7f9f85bd.jpg,10,relabel,17,"Visual review of original sign and surrounding context, actual P.127 (60)."
+train,1691,2884_jpg.rf.edbc80bf5943ebc65106d824563ad754.jpg,10,relabel,8,"Visual review of original sign and surrounding context, actual P.131a."
+test,188,2508_jpg.rf.a662eb006d16e062e9a460d7d1d193e7.jpg,11,relabel,1,"Visual review of original sign and surrounding context, actual I.434a."
+train,440,IMG_4221-MOV_out0014_png.rf.7e53b225d55eb6316c37068139fbd10c.jpg,12,relabel,15,"Visual review of original sign and surrounding context, actual P.127 (40)."
+valid,342,0180_jpg.rf.a5a4b30df51352d9668cad55217ec4f3.jpg,12,relabel,13,"Visual review of original sign and surrounding context, actual R.303."
+train,482,IMG_4224-MOV_out0006_png.rf.81d982adda6d78795e3d1e1d608d8e52.jpg,14,relabel,22,"Visual review of original sign and surrounding context, actual W.207c."
+train,577,2936_jpg.rf.89c222be4d904672b4746b2370f62e1f.jpg,14,relabel,12,"Visual review of original sign and surrounding context, actual W.224."
+train,1431,2007_jpg.rf.53b147b154f4a3b22dc437859bf515dc.jpg,14,relabel,23,"Visual review of original sign and surrounding context, actual W.207b."
+train,2140,1677_jpg.rf.1d92ae324de5486a90e660420afdd874.jpg,14,relabel,3,"Visual review of original sign and surrounding context, actual W.201b."
+valid,307,2008_jpg.rf.91b12b73f931ccdcd913cc8322eaf2c5.jpg,14,relabel,23,"Visual review of original sign and surrounding context, actual W.207b."
+train,1001,IMG_4022-MOV_out0179_png.rf.db4b9c0c0d5074bd408b72648ba2a93c.jpg,15,relabel,9,"Visual review of original sign and surrounding context, actual P.123b."
+train,2322,0761_jpg.rf.2a56e463e23bd5802848d795d6378a3b.jpg,15,relabel,17,"Visual review of original sign and surrounding context, actual P.127 (60)."
+valid,95,0481_jpg.rf.3391b73a57d1ed9f75f0ab1d1f2d9163.jpg,15,relabel,12,"Visual review of original sign and surrounding context, actual W.224."
+train,2962,3020_jpg.rf.b9720b3b3b3c3444839a16f7467a0d34.jpg,16,relabel,2,"Visual review of original sign and surrounding context, actual W.201a."
+train,283,IMG_4212-MOV_out0012_png.rf.6f80c99fb8e57c85521ce7e43a190146.jpg,18,relabel,23,"Visual review of original sign and surrounding context, actual W.207b."
+train,2446,IMG_4127-MOV_out0012_png.rf.3682c5b789f2106f3f028f0a32c8d12b.jpg,19,relabel,22,"Visual review of original sign and surrounding context, actual W.207c."
+test,108,3160_jpg.rf.6ee2fae74726e4b207babc7f32d88422.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+test,129,3161_jpg.rf.865701534217babacff588465273abe0.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+test,165,3146_jpg.rf.96f6e93a306ae4b60bb97b6a67e74975.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+test,167,3162_jpg.rf.9880c2430ad8ac390d80a8ff49807dbd.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,102,3145_jpg.rf.0913cb90ad8bc3c67f00b8a13efcf648.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,233,3141_jpg.rf.6bd8740ad434931922a5b45a838f5ec8.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,511,3137_jpg.rf.844f9fdcafd7b5ce97053fbce4cacb67.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,611,3157_jpg.rf.8d3f94b14e7b1ebf0e57d90dfb017f63.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,728,3143_jpg.rf.c3c6ca1318ad3dcaae4ab08e10a1911d.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1042,3158_jpg.rf.de4b3e8e812cd5f26546e99573ac4d04.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1119,3163_jpg.rf.e6579bfbe1cbca39d1b5bb74d19f6041.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1384,3139_jpg.rf.4fb68e687ff3a766a3e2109bf61f3b12.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1456,3164_jpg.rf.55a29517ea926c6b860cceb0dd22f45c.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1515,3130_jpg.rf.5b4ff23472dab1bd449799bfb3996af3.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1650,3144_jpg.rf.e97a18f287523181d7244a0ef04a907c.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1794,3155_jpg.rf.f5ea7a45f3679e7bac6ca8a086202054.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,2366,3142_jpg.rf.3037dbd50022df64a95ca1e21777e276.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,2720,3140_jpg.rf.a362c1e8a806eb28725218287138d87b.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+valid,270,3156_jpg.rf.7ffb8d80c56828fe8c8c021f3f4fa23b.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+valid,336,IMG_4086-MOV_out0013_png.rf.a3f4012df87d30011c20276a8981efe5.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+valid,388,3159_jpg.rf.bb3ff623930b9d1f3fcce8369f63382e.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+valid,398,3138_jpg.rf.bb9cea797f22f09fe0fc3b19d4801a4a.jpg,6,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,429,3133_jpg.rf.7d82e3a704da0b691433634f150693d8.jpg,14,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,771,3136_jpg.rf.c7059504d119a8d98b283d116dfe9b7d.jpg,14,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1338,3135_jpg.rf.4bf908da85e28381834eb2962d7a139b.jpg,14,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,1601,3134_jpg.rf.62e55b4e3fbc26cde422512ebdaca4b2.jpg,14,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,2012,3132_jpg.rf.12d8cc8939ecb41a27b2c56af78a7217.jpg,14,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,2292,3131_jpg.rf.2872104c893c8decc6260fe41da8ba5d.jpg,14,drop,,Rigid truck sign (P.106a) outside the 23-class mapping.
+train,82,z4917506395090_e4e14b7931139e90d74f11c174fa8a3b_jpg.rf.0692040a5d663f960e2475e54784a9ef.jpg,20,drop,,"Same 8t sign, bbox offset; keep annotation 81."
+train,83,z4917506395090_e4e14b7931139e90d74f11c174fa8a3b_jpg.rf.0692040a5d663f960e2475e54784a9ef.jpg,20,drop,,"Same 8t sign, bbox offset; keep annotation 81."
+train,894,2604_jpg.rf.d22bbaa5f74ababf1cf13a35990c1913.jpg,8,drop,,"Same parking sign, larger loose box; keep annotation 898."
+train,1768,z4917506388844_f4276d4ec50c4bc7964453cc5a8ce346_jpg.rf.f358ddf6ff6fee4396d84f5204752fea.jpg,20,drop,,"Same 8t sign, partial box; keep annotation 1767."
+train,1769,z4917506388844_f4276d4ec50c4bc7964453cc5a8ce346_jpg.rf.f358ddf6ff6fee4396d84f5204752fea.jpg,20,drop,,"Same 8t sign, partial box; keep annotation 1767."
+train,2973,IMG_4033-MOV_out0019_png.rf.ba3a061e5f3ca2e8cb7d0e055b1614a8.jpg,23,drop,,10x1 box on background; left-branch sign already annotated by 2972; keep annotation 2972.
+train,610,004_jpg.rf.8c2bc5f61e604614a2abab75e27f6c02.jpg,13,drop,,Partial duplicate of the complete roundabout box on 002.

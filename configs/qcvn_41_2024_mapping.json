@@ -1,0 +1,288 @@
+{
+  "standard": "QCVN 41:2024/BGTVT",
+  "circular": "Thông tư 51/2024/TT-BGTVT",
+  "effective_date": "2025-01-01",
+  "groups": {
+    "P": "Biển báo cấm",
+    "W": "Biển báo nguy hiểm và cảnh báo",
+    "R": "Biển hiệu lệnh",
+    "I": "Biển chỉ dẫn",
+    "S": "Biển phụ, biển viết bằng chữ"
+  },
+  "academic_23": {
+    "0": {
+      "raw_id": 1,
+      "raw_name": "Bus station",
+      "qcvn_code": "I.434a",
+      "group": "I",
+      "name_vi": "Bến xe buýt",
+      "name_en": "Bus station",
+      "mapping_level": "exact"
+    },
+    "1": {
+      "raw_id": 2,
+      "raw_name": "Dangerous turn left",
+      "qcvn_code": "W.201a",
+      "group": "W",
+      "name_vi": "Ngoặt nguy hiểm bên trái",
+      "name_en": "Dangerous turn left",
+      "mapping_level": "exact"
+    },
+    "2": {
+      "raw_id": 3,
+      "raw_name": "Dangerous turn right",
+      "qcvn_code": "W.201b",
+      "group": "W",
+      "name_vi": "Ngoặt nguy hiểm bên phải",
+      "name_en": "Dangerous turn right",
+      "mapping_level": "exact"
+    },
+    "3": {
+      "raw_id": 4,
+      "raw_name": "No U-turn",
+      "qcvn_code": "P.124a",
+      "group": "P",
+      "name_vi": "Cấm quay đầu xe",
+      "name_en": "No U-turn",
+      "mapping_level": "exact"
+    },
+    "4": {
+      "raw_id": 5,
+      "raw_name": "No entry",
+      "qcvn_code": "P.102",
+      "group": "P",
+      "name_vi": "Cấm đi ngược chiều",
+      "name_en": "No entry",
+      "mapping_level": "exact"
+    },
+    "5": {
+      "raw_id": 6,
+      "raw_name": "No entry for containers",
+      "qcvn_code": "P.108a",
+      "group": "P",
+      "name_vi": "Cấm xe sơ-mi rơ-moóc",
+      "name_en": "No semi-trailer trucks",
+      "mapping_level": "exact",
+      "note": "Only semi-trailer signs are in scope. Reviewed rigid-truck signs are excluded in academic_label_fixes.csv."
+    },
+    "6": {
+      "raw_id": 7,
+      "raw_name": "No left turn sign",
+      "qcvn_code": "P.123a",
+      "group": "P",
+      "name_vi": "Cấm rẽ trái",
+      "name_en": "No left turn",
+      "mapping_level": "exact"
+    },
+    "7": {
+      "raw_id": 8,
+      "raw_name": "No parking",
+      "qcvn_code": "P.131a",
+      "group": "P",
+      "name_vi": "Cấm đỗ xe",
+      "name_en": "No parking",
+      "mapping_level": "exact"
+    },
+    "8": {
+      "raw_id": 9,
+      "raw_name": "No right turn sign",
+      "qcvn_code": "P.123b",
+      "group": "P",
+      "name_vi": "Cấm rẽ phải",
+      "name_en": "No right turn",
+      "mapping_level": "exact"
+    },
+    "9": {
+      "raw_id": 10,
+      "raw_name": "No stopping",
+      "qcvn_code": "P.130",
+      "group": "P",
+      "name_vi": "Cấm dừng xe và đỗ xe",
+      "name_en": "No stopping and parking",
+      "mapping_level": "exact"
+    },
+    "10": {
+      "raw_id": 11,
+      "raw_name": "Pass by on right",
+      "qcvn_code": "R.302a",
+      "group": "R",
+      "name_vi": "Đi vòng chướng ngại vật sang phải",
+      "name_en": "Keep right",
+      "mapping_level": "exact"
+    },
+    "11": {
+      "raw_id": 12,
+      "raw_name": "Perdestrian crossing",
+      "qcvn_code": "W.224",
+      "group": "W",
+      "name_vi": "Đường người đi bộ cắt ngang",
+      "name_en": "Pedestrian crossing",
+      "mapping_level": "exact",
+      "note": "Fixed typo in raw dataset ('Perdestrian' -> 'Pedestrian')."
+    },
+    "12": {
+      "raw_id": 13,
+      "raw_name": "Roundabout",
+      "qcvn_code": "R.303",
+      "group": "R",
+      "name_vi": "Nơi giao nhau chạy theo vòng xuyến",
+      "name_en": "Roundabout",
+      "mapping_level": "exact"
+    },
+    "13": {
+      "raw_id": 14,
+      "raw_name": "Slow down",
+      "qcvn_code": "W.245a",
+      "group": "W",
+      "name_vi": "Đi chậm",
+      "name_en": "Slow down",
+      "mapping_level": "exact"
+    },
+    "14": {
+      "raw_id": 15,
+      "raw_name": "Speed less than 40km-h",
+      "qcvn_code": "P.127",
+      "speed_kmh": 40,
+      "group": "P",
+      "name_vi": "Tốc độ tối đa 40 km/h",
+      "name_en": "Speed limit 40 km/h",
+      "mapping_level": "exact"
+    },
+    "15": {
+      "raw_id": 16,
+      "raw_name": "Speed less than 50km-h",
+      "qcvn_code": "P.127",
+      "speed_kmh": 50,
+      "group": "P",
+      "name_vi": "Tốc độ tối đa 50 km/h",
+      "name_en": "Speed limit 50 km/h",
+      "mapping_level": "exact"
+    },
+    "16": {
+      "raw_id": 17,
+      "raw_name": "Speed less than 60km-h",
+      "qcvn_code": "P.127",
+      "speed_kmh": 60,
+      "group": "P",
+      "name_vi": "Tốc độ tối đa 60 km/h",
+      "name_en": "Speed limit 60 km/h",
+      "mapping_level": "exact"
+    },
+    "17": {
+      "raw_id": 18,
+      "raw_name": "Stop",
+      "qcvn_code": "R.122",
+      "group": "R",
+      "name_vi": "Dừng lại (STOP)",
+      "name_en": "Stop",
+      "mapping_level": "exact"
+    },
+    "18": {
+      "raw_id": 19,
+      "raw_name": "Traffic light",
+      "qcvn_code": "W.209",
+      "group": "W",
+      "name_vi": "Giao nhau có tín hiệu đèn",
+      "name_en": "Traffic light",
+      "mapping_level": "exact"
+    },
+    "19": {
+      "raw_id": 20,
+      "raw_name": "Weight limit",
+      "qcvn_code": "P.115",
+      "group": "P",
+      "name_vi": "Hạn chế trọng tải toàn bộ xe",
+      "name_en": "Weight limit",
+      "mapping_level": "exact",
+      "note": "Top montage samples display 8t."
+    },
+    "20": {
+      "raw_id": 21,
+      "raw_name": "Yield intersection",
+      "qcvn_code": "W.207a",
+      "group": "W",
+      "name_vi": "Giao với đường không ưu tiên hai bên",
+      "name_en": "Priority road (cross minor road)",
+      "mapping_level": "exact",
+      "note": "Raw English name is misleading; image shows W.207a."
+    },
+    "21": {
+      "raw_id": 22,
+      "raw_name": "Yield to left",
+      "qcvn_code": "W.207c",
+      "group": "W",
+      "name_vi": "Giao với đường không ưu tiên bên trái",
+      "name_en": "Priority road (minor road on left)",
+      "mapping_level": "exact",
+      "note": "Follows QCVN 41:2024 Figure C.7: W.207c = left branch."
+    },
+    "22": {
+      "raw_id": 23,
+      "raw_name": "Yield to right",
+      "qcvn_code": "W.207b",
+      "group": "W",
+      "name_vi": "Giao với đường không ưu tiên bên phải",
+      "name_en": "Priority road (minor road on right)",
+      "mapping_level": "exact",
+      "note": "Follows QCVN 41:2024 Figure C.7: W.207b = right branch."
+    }
+  },
+  "zalo_7": {
+    "0": {
+      "raw_id": 1,
+      "raw_name": "Cấm ngược chiều",
+      "qcvn_code": "P.102",
+      "group": "P",
+      "name_vi": "Cấm ngược chiều",
+      "mapping_level": "exact"
+    },
+    "1": {
+      "raw_id": 2,
+      "raw_name": "Cấm dừng và đỗ",
+      "qcvn_code": "P.130, P.131a/b/c",
+      "group": "P",
+      "name_vi": "Cấm dừng và đỗ",
+      "mapping_level": "group"
+    },
+    "2": {
+      "raw_id": 3,
+      "raw_name": "Cấm rẽ",
+      "qcvn_code": "P.123, P.124 và các biến thể",
+      "group": "P",
+      "name_vi": "Cấm rẽ / cấm quay đầu",
+      "mapping_level": "group"
+    },
+    "3": {
+      "raw_id": 4,
+      "raw_name": "Giới hạn tốc độ",
+      "qcvn_code": "P.127",
+      "group": "P",
+      "name_vi": "Giới hạn tốc độ tối đa",
+      "mapping_level": "value_unspecified"
+    },
+    "4": {
+      "raw_id": 5,
+      "raw_name": "Cấm còn lại",
+      "qcvn_code": "P.xxx (other)",
+      "group": "P",
+      "name_vi": "Biển cấm khác",
+      "mapping_level": "group"
+    },
+    "5": {
+      "raw_id": 6,
+      "raw_name": "Nguy hiểm",
+      "qcvn_code": "W.xxx",
+      "group": "W",
+      "name_vi": "Biển nguy hiểm và cảnh báo",
+      "mapping_level": "group"
+    },
+    "6": {
+      "raw_id": 7,
+      "raw_name": "Hiệu lệnh",
+      "qcvn_code": "R.xxx",
+      "group": "R",
+      "name_vi": "Biển hiệu lệnh",
+      "mapping_level": "group"
+    }
+  }
+}
